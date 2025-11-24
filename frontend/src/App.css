@@ -1,0 +1,132 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 25%, #FFB26B 50%, #FFD93D 75%, #FF6B9D 100%);
+  color: white;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 25%, #FFB26B 50%, #FFD93D 75%, #FF6B9D 100%); }
+  50% { background: linear-gradient(135deg, #FF8E72 0%, #FFB26B 25%, #FFD93D 50%, #FF6B9D 75%, #FF6B6B 100%); }
+  100% { background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 25%, #FFB26B 50%, #FFD93D 75%, #FF6B9D 100%); }
+}
+
+
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.header h1 {
+  font-size: 3.5em;
+  margin: 0 0 10px 0;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+}
+
+.header p {
+  font-size: 1.2em;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.movies-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.movie-image {
+  width: 100%;
+  height: 300px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3em;
+  color: white;
+  overflow: hidden;
+}
+
+.movie-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-content {
+  padding: 20px;
+}
+
+.movie-title {
+  font-size: 1.3em;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.movie-year {
+  color: #888;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.movie-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1.1em;
+}
+
+.rating-score {
+  color: #666;
+  font-weight: bold;
+}
+
+.movie-genre {
+  color: #667eea;
+  font-size: 0.85em;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.movie-description {
+  color: #555;
+  font-size: 0.95em;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.movie-price {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: bold;
+}
